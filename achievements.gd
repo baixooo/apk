@@ -1,0 +1,31 @@
+class_name Achievements
+extends RefCounted
+
+const LIST = {
+	"first_match": {"name": "Primeira Mordida", "desc": "Jogue sua primeira partida.", "cat": "Primeiras partidas"},
+	"first_win": {"name": "Sobrevivente", "desc": "Vença uma partida.", "cat": "Primeiras partidas"},
+	"streak_3": {"name": "Maré de Sorte", "desc": "Vença 3 partidas seguidas.", "cat": "Vitórias", "unlock_char": "pimenta"},
+	"streak_5": {"name": "Intocável", "desc": "Vença 5 partidas seguidas.", "cat": "Vitórias"},
+	"wins_10": {"name": "Veterano do Cesto", "desc": "Acumule 10 vitórias.", "cat": "Vitórias"},
+	"no_damage": {"name": "Casca Intacta", "desc": "Vença sem perder Seiva.", "cat": "Raras"},
+	"one_hp": {"name": "Por um Fio", "desc": "Vença com apenas 1 de Seiva.", "cat": "Raras"},
+	"hard_win": {"name": "Sem Piedade", "desc": "Vença na dificuldade Difícil.", "cat": "Desafios"},
+	"rotten_10": {"name": "Estômago de Ferro", "desc": "Coma 10 sementes podres.", "cat": "Estatísticas"},
+	"items_20": {"name": "Colecionador", "desc": "Use 20 itens.", "cat": "Estatísticas"},
+	"ability_10": {"name": "Dom do Pomar", "desc": "Use 10 habilidades.", "cat": "Estatísticas"},
+	"patient": {"name": "Paciência Podre", "desc": "Vença passando a vez 2 vezes ou mais.", "cat": "Segredos", "secret": true},
+	"pacifist": {"name": "Mãos Limpas", "desc": "Vença sem oferecer sementes nem usar itens.", "cat": "Segredos", "secret": true},
+	"mirror": {"name": "Reflexo Cruel", "desc": "Sobreviva a um Espelho Podre.", "cat": "Segredos", "secret": true},
+	"clue_1": {"name": "Curioso", "desc": "Encontre sua primeira pista.", "cat": "Descobertas"},
+	"clue_6": {"name": "Investigadora", "desc": "Encontre 6 pistas.", "cat": "Descobertas"},
+	"clue_all": {"name": "Arqueóloga do Pomar", "desc": "Encontre todas as pistas.", "cat": "Descobertas"},
+	"any_ending": {"name": "Fim de Safra", "desc": "Alcance qualquer final.", "cat": "História"},
+	"ending_pomar": {"name": "Raízes Livres", "desc": "Final: Libertar o Pomar.", "cat": "História"},
+	"ending_anfitria": {"name": "A Nova Cabeceira", "desc": "Final: Assumir o Cesto.", "cat": "História", "secret": true},
+	"ending_fuga": {"name": "Só Nós Duas", "desc": "Final: Fugir com Ameixinha.", "cat": "História"},
+	"ending_colheita": {"name": "Colhida", "desc": "Final: Aceitar a Colheita.", "cat": "História", "secret": true},
+	"all_endings": {"name": "Todas as Estações", "desc": "Veja os 4 finais.", "cat": "Raras", "secret": true},
+	"challenge_1": {"name": "Aceito o Desafio", "desc": "Complete um desafio.", "cat": "Desafios"},
+	"challenge_all": {"name": "Mestre dos Desafios", "desc": "Complete todos os desafios.", "cat": "Desafios"},
+	"full_cast": {"name": "Elenco Completo", "desc": "Desbloqueie todos os personagens.", "cat": "Personagens", "secret": true},
+}
